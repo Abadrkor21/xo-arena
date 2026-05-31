@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XO Arena</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HOME SCREEN -->
+    <div id="homeScreen" class="screen active">
+
+        <h1 class="logo">XO Arena</h1>
+
+        <p class="creator">
+            ⚡ Developed by Abadrkor21
+        </p>
+
+        <button id="pvpBtn" class="menu-btn">
+            👥 Player vs Player
+        </button>
+
+        <button id="aiBtn" class="menu-btn">
+            🤖 Player vs AI
+        </button>
+
+    </div>
+
+    <!-- DIFFICULTY SCREEN -->
+    <div id="difficultyScreen" class="screen">
+
+        <h2>Choose Difficulty</h2>
+
+        <button class="difficulty-btn" data-level="easy">
+            🟢 Easy
+        </button>
+
+        <button class="difficulty-btn" data-level="medium">
+            🟡 Medium
+        </button>
+
+        <button class="difficulty-btn" data-level="hard">
+            🔴 Hard
+        </button>
+
+        <button id="backHome" class="back-btn">
+            ⬅ Back
+        </button>
+
+    </div>
+
+    <!-- GAME SCREEN -->
+    <div id="gameScreen" class="screen">
+
+        <h2 id="modeText">
+            Mode: PvP
+        </h2>
+
+        <h3 id="status">
+            Turn: X
+        </h3>
+
+        <div class="board">
+
+            <div class="cell" data-index="0"></div>
+            <div class="cell" data-index="1"></div>
+            <div class="cell" data-index="2"></div>
+
+            <div class="cell" data-index="3"></div>
+            <div class="cell" data-index="4"></div>
+            <div class="cell" data-index="5"></div>
+
+            <div class="cell" data-index="6"></div>
+            <div class="cell" data-index="7"></div>
+            <div class="cell" data-index="8"></div>
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="restartBtn">
+                🔄 Restart
+            </button>
+
+            <button id="menuBtn">
+                🏠 Menu
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- WIN MODAL -->
+    <div id="winModal" class="modal">
+
+        <div class="modal-content">
+
+            <h2 id="winnerText">
+                Winner
+            </h2>
+
+            <button id="continueBtn">
+                Continue
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+
+    <!-- Main JS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
